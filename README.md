@@ -60,15 +60,6 @@ This is the main interface.
 2. **Open in browser**
    - Simply open `index.html` in your web browser
 
-
-## 📁 Project Structure
-
-chess-game/
-├── index.html          # Main HTML file
-├── styles.css          # All styling and themes
-├── chess.js           # Game logic and AI
-└── README.md          # This file
-
 ## 🎯 How to Play
 
 ### Basic Controls

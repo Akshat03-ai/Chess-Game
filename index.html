@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Chess</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="board-wrap">
+    <div id="board" class="flip-container board"></div>
+
+    <div class="toolbar">
+      <div class="controls">
+        <button id="undo">Undo</button>
+        <button id="reset">Reset</button>
+        <button id="flipBtn">Flip Board</button>
+      </div>
+<label>Theme:
+  <select id="boardTheme">
+    <option value="default">Default</option>
+    <option value="ba">Bronze Age</option>
+    <option value="wf">Winterfell</option>
+    <option value="bs">Bloodstone</option>
+    <option value="av">Amethyst Void</option>
+    <option value="ed">Emerald Dynasty</option>
+    <option value="sm">Slate Marble </option>
+    <option value="mo">Midnight Ocean</option>
+    <option value="ps">Pine & Snow </option>
+    <option value="cc">Coffee Cream</option>
+    <option value="fm">Forest Moss</option>
+    <option value="rg">Royal Gambit</option>
+    <option value="tl">TLOU </option>
+    <option value="np">Nether Portal</option>
+    <option value="ss">Soulsborne</option>
+    <option value="ap">Aperture</option>
+    <option value="rp">Rapture</option>
+    <option value="wl">Wasteland</option>
+    <option value="er">Elden Ring</option>
+    <option value="sh">Silent Hill</option>
+<option value="hc">Hylian Crest</option>
+<option value="bf">Bonfire</option>
+<option value="wp">Warp Pipe</option>
+<option value="tg">Tron Grid</option>
+<option value="sl">Sith Lord</option>
+<option value="mx">Matrix</option>
+<option value="r8">Retro 8-Bit</option>
+<option value="pi">Parchment & Ink</option>
+<option value="oc">Oceanic</option>
+<option value="md">Mediterranean</option>
+<option value="fr">Frost</option>
+<option value="ch">Charcoal</option>
+<option value="ln">Linen</option>
+<option value="dk">Dusk</option>
+<option value="qz">Quartz</option>
+   <option value="maple">Antique Maple</option>
+   <option value="stonehenge">Stonehenge</option>
+   <option value="sepia">Sepia</option>
+
+
+  </select>
+</label>
+      <div style="margin-left:12px;">
+        <span id="status">White to move</span><br/>
+        <span class="small" id="substatus"></span>
+      </div>
+    </div>
+
+    <div style="margin-top:10px; display:flex; gap:12px; align-items:center;">
+      <label><input type="checkbox" id="playWithAI"> Play vs AI</label>
+      <label class="small">AI depth: <input type="number" id="aiDepth" min="1" max="4" value="2"></label>
+      <label class="small">AI delay(ms): <input type="number" id="aiDelay" min="0" value="1500"></label>
+      <label class="small">AI plays as:
+        <select id="aiPlays">
+          <option value="black" selected>Black</option>
+          <option value="white">White</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <div class="captured-box" id="capturedBox">
+    <div><strong>Captured (White)</strong></div>
+    <div class="cap-row" id="whiteCaps"></div>
+    <hr/>
+    <div><strong>Captured (Black)</strong></div>
+    <div class="cap-row" id="blackCaps"></div>
+
+    <!-- Footer under captured area as requested -->
+    <div style="text-align:center; font-weight:600; margin-top:8px;">Made by Akshat♟️</div>
+  </div>
+</div>
+
+<!-- Promotion modal -->
+<div id="promoModal">
+  <div class="promoCard">
+    <div>
+      <div style="font-weight:700; margin-bottom:6px">Promote pawn to:</div>
+      <div style="display:flex; gap:8px;">
+        <button data-piece="q">♕</button>
+        <button data-piece="r">♖</button>
+        <button data-piece="b">♗</button>
+        <button data-piece="n">♘</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="chess.js"></script>
+</body>
+</html>

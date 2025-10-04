@@ -2,9 +2,6 @@
 
 A fully-featured chess game built with vanilla HTML, CSS, and JavaScript. Play against the AI or a friend with multiple board themes and customization options.
 
-![Chess Game](https://img.shields.io/badge/Game-Chess-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
-
 ## 🧩 Technical Details
 
 ### Technologies Used
@@ -50,12 +47,14 @@ A fully-featured chess game built with vanilla HTML, CSS, and JavaScript. Play a
 
 This is the main interface.
 
-<p align="center"> <img src="ui.png" width="600"> </p>
+<p align="center"> <img src="image/ui.png" width="600"> </p>
 
 ## 🛠️ Installation
 
 1. **Clone the repository**
+
    git clone https://github.com/Akshat03-ai/Chess-Game.git
+
    cd Chess-Game
 
 2. **Open in browser**
